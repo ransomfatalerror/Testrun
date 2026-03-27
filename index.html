@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Dodge</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Space Dodge</h1>
+    <div class="game-container">
+      <canvas id="gameCanvas" width="800" height="600"></canvas>
+      <div class="overlay hidden" id="overlay">
+        <div class="panel">
+          <h2 id="message">Game Over</h2>
+          <p id="finalScore">Score: 0</p>
+          <button id="restartButton">Play Again</button>
+        </div>
+      </div>
+    </div>
+    <section class="instructions">
+      <h2>How to play</h2>
+      <ul>
+        <li>Use <strong>left / right arrow</strong> or <strong>A / D</strong> to move.</li>
+        <li>Avoid the falling asteroids.</li>
+        <li>Survive as long as possible to earn a high score.</li>
+      </ul>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
